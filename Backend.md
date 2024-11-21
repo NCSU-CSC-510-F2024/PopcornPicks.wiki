@@ -52,6 +52,8 @@ Input :
 - Dictionary of movies grouped by watchlist category titled "categorized_data".\
 
 Output: Sends email for valid email, otherwise raises exception in the server logs
+### get_imbd_rating()
+Fetches the user rating of the movie from IMDb
 ## [search.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/search.py)
 ### starts_with(word)
 Function to check movie prefix\
