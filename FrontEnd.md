@@ -22,6 +22,10 @@ Sends a POST request to the /addtoWatchlist endpoint with an IMDb ID to add a mo
 Sends a GET request to the /getWatchlist endpoint to retrieve the current user's watchlist. The response contains all movies in the user's watchlist.
 ### deleteFromWatchlist(imdbID)
 Sends a DELETE request to the /deleteFromWatchlist endpoint with an IMDb ID to remove a movie from the user's watchlist. The response confirms whether the movie was successfully removed.
+### getWallData()
+Fetches the reviews from the wall database
+### addReview()
+Adds a review to the wall
 ## [AuthContext.js](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/frontend/src/AuthContext.js)
 ### AuthContext
 A React context (AuthContext) is created to manage and share authentication state (JWT token) across the application. This context allows components to access and modify the user's authentication status.
