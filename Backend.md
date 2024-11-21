@@ -28,6 +28,10 @@ Handles user feedback submission.
 Handles user feedback submission and mails the results.
 ### success()
 Renders the success page.
+### review()
+Handles the submission of a movie review
+### wall_posts()
+Gets the posts for the wall
 ## [utils.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/utils.py)
 ### create_colored_tags(genres)
 An utility function that creates colored, genre-specific tags.\
